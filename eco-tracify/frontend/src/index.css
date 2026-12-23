@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  font-family: var(--eco-font-sans);
+  color: var(--eco-ink-900);
+  background-color: var(--eco-bg-canvas);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--eco-bg-canvas);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--eco-focus-ring);
+  outline-offset: 2px;
+}
+
+.eco-font-display {
+  font-family: var(--eco-font-display);
+}
+
+.eco-font-serif-italic {
+  font-family: var(--eco-font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Dribbble-inspired luminous botanical mesh + architectural grid canvas */
+.eco-mesh-canvas {
+  background-color: #f7f8f4;
+  background-image:
+    radial-gradient(at 8% 12%, rgba(201, 224, 173, 0.42) 0px, transparent 48%),
+    radial-gradient(at 92% 10%, rgba(214, 232, 206, 0.48) 0px, transparent 45%),
+    radial-gradient(at 82% 88%, rgba(235, 228, 209, 0.45) 0px, transparent 50%),
+    linear-gradient(to right, rgba(22, 34, 26, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 34, 26, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}

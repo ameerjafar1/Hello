@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+
+  /* Surface & Canvas */
+  --eco-bg-canvas: #f7f8f4;
+  --eco-bg-surface: #ffffff;
+  --eco-bg-subtle: #eff2ea;
+  --eco-bg-forest: #102418;
+
+  /* Brand & Accent */
+  --eco-forest-900: #102418;
+  --eco-forest-800: #1f422b;
+  --eco-forest-700: #2c5538;
+  --eco-sage-600: #55754c;
+  --eco-sage-500: #708067;
+  --eco-sage-400: #89a07b;
+  --eco-moss-200: #dce8cb;
+  --eco-moss-100: #edf4e8;
+
+  /* Ink & Typography */
+  --eco-ink-900: #16221a;
+  --eco-ink-800: #233328;
+  --eco-ink-700: #465346;
+  --eco-ink-500: #737d70;
+  --eco-ink-400: #969e92;
+
+  /* Borders & Focus */
+  --eco-border: rgba(22, 34, 26, 0.09);
+  --eco-border-strong: rgba(22, 34, 26, 0.16);
+  --eco-focus-ring: #8bab72;
+
+  /* Semantic Status */
+  --eco-error-bg: #fff1ef;
+  --eco-error-border: #f3cbc5;
+  --eco-error-text: #944a42;
+  --eco-success-bg: #edf4e9;
+  --eco-success-border: #cde0c4;
+  --eco-success-text: #3e6241;
+
+  /* Fonts */
+  --eco-font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --eco-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --eco-font-serif: Georgia, 'Times New Roman', serif;
+
+  /* Crisp Dribbble-style layered shadows */
+  --eco-shadow-sm: 0 1px 2px rgba(16, 36, 24, 0.04), 0 8px 24px -6px rgba(16, 36, 24, 0.06);
+  --eco-shadow-card: 0 2px 6px rgba(16, 36, 24, 0.04), 0 24px 56px -16px rgba(16, 36, 24, 0.10);
+  --eco-shadow-btn: 0 4px 12px rgba(44, 85, 56, 0.20);
+  --eco-shadow-btn-hover: 0 8px 20px rgba(31, 66, 43, 0.26);
+}
